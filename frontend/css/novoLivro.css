@@ -1,0 +1,49 @@
+main{
+    max-width: 720px;
+    margin: 36px auto;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+main h1{
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+}
+
+form{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+label{
+    display: block;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="number"],
+textarea{
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+input[type="submit"]{
+    justify-self: end;
+    background: rgb(73, 13, 151);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: 1px solid #000;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+input[type="submit"]:hover{
+    filter: brightness(1.05);
+}
